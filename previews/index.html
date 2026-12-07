@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HOR1ZON GitHub Profile Local Preview</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1f2328;
+      --border: #d0d7de;
+      --subtle: #656d76;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --fg: #e6edf3;
+        --border: #30363d;
+        --subtle: #8b949e;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 28px 20px 60px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px 28px;
+    }
+    .hero-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 16px;
+    }
+    .hero-table td {
+      width: 50%;
+      vertical-align: top;
+      text-align: center;
+      border: 1px solid var(--border);
+      padding: 12px;
+    }
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin: 12px 0;
+    }
+    .connect {
+      display: flex;
+      justify-content: center;
+      gap: 4px;
+      margin-top: 10px;
+    }
+    .connect img {
+      width: 15%;
+    }
+    h2 {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      margin-top: 26px;
+    }
+    .divider {
+      width: 100%;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <img src="../assets/banner-horizon.svg" width="100%" alt="Banner" />
+
+    <table class="hero-table">
+      <tr>
+        <td>
+          <img src="../assets/town-top.svg" width="100%" alt="Town Top" />
+          <div style="margin-top: 8px;">
+            <a href="https://profile.horizon7301.workers.dev" target="_blank">
+              <img src="../assets/hor1zon-town.svg" width="96%" alt="HOR1ZON Town" />
+            </a>
+          </div>
+        </td>
+        <td>
+          <img src="../assets/card-top.svg" width="100%" alt="Card Top" />
+          <div style="margin: 16px 0; font-family: Consolas, monospace; color: #38bdf8; font-size: 16px; font-weight: 600;">
+            Electronic Info Eng Undergraduate<br />
+            AI Engineering &amp; Indie Tool Builder
+          </div>
+          <img src="../assets/info-skills.svg" width="100%" alt="Info Skills" />
+          <hr style="border: none; border-top: 1px solid var(--border); margin: 12px 0;" />
+          <div class="connect">
+            <img src="../assets/connect/town.svg" alt="Town" />
+            <img src="../assets/connect/github.svg" alt="GitHub" />
+            <img src="../assets/connect/x.svg" alt="X" />
+            <img src="../assets/connect/discord.svg" alt="Discord" />
+            <img src="../assets/connect/gmail.svg" alt="Gmail" />
+            <img src="../assets/connect/netease.svg" alt="NetEase" />
+          </div>
+        </td>
+      </tr>
+    </table>
+
+    <img class="divider" src="../assets/section-divider.svg" alt="" />
+
+    <h2>🤖 AI Development Tools</h2>
+    <div class="row">
+      <img src="../assets/badges/claude-code.svg" alt="Claude Code" />
+      <img src="../assets/badges/codex.svg" alt="Codex" />
+      <img src="../assets/badges/cursor.svg" alt="Cursor" />
+      <img src="../assets/badges/vscode.svg" alt="VS Code" />
+      <img src="../assets/badges/antigravity.svg" alt="Antigravity" />
+    </div>
+
+    <h2>🧠 Familiar LLMs</h2>
+    <div class="row">
+      <img src="../assets/badges/gemini.svg" alt="Gemini" />
+      <img src="../assets/badges/claude.svg" alt="Claude" />
+      <img src="../assets/badges/deepseek.svg" alt="DeepSeek" />
+      <img src="../assets/badges/chatgpt.svg" alt="ChatGPT" />
+    </div>
+
+    <img class="divider" src="../assets/section-divider.svg" alt="" />
+
+    <h2>✨ Currently Building 持续探索</h2>
+    <img src="../assets/currently-building.svg" width="100%" alt="Currently Building" />
+  </div>
+</body>
+</html>

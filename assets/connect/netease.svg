@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="90" viewBox="0 0 90 90" role="img" aria-label="网易云音乐">
+  <defs>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .lbl { font-family: 'Segoe UI', Arial, 'PingFang SC', sans-serif; font-size: 11px; fill: #475569; }
+    @media (prefers-color-scheme: dark) {
+      .lbl { fill: #cbd5e1; }
+    }
+  </style>
+  <circle cx="45" cy="33" r="24" fill="#ffffff" stroke="url(#ring)" stroke-width="1.4"/>
+  <svg x="33" y="21" width="24" height="24" viewBox="0 0 24 24" fill="#E60026" color="#E60026"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm3.4 13.7a2.4 2.4 0 1 1-1.6-2.26V8.6l-4.2 1.1v5.1a2.4 2.4 0 1 1-1.6-2.26V8.3a1 1 0 0 1 .74-.96l5.8-1.52A1 1 0 0 1 15.8 6.8v6.64a2.4 2.4 0 0 1-.4 2.26z"/></svg>
+  <text class="lbl" x="45" y="78" text-anchor="middle">网易云音乐</text>
+</svg>

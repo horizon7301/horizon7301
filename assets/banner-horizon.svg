@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="185" viewBox="0 0 1200 185" role="img" aria-label="Hi, I'm Horizon — Welcome to HOR1ZON Town">
+  <defs>
+    <linearGradient id="sky-day" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="48%" stop-color="#0ea5e9"/>
+      <stop offset="85%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="sky-night" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d1e"/>
+      <stop offset="45%" stop-color="#172554"/>
+      <stop offset="80%" stop-color="#0f4c75"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="horizon-glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#34d399" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="banner-clip">
+      <rect width="1200" height="185" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .bg-day { display: inline; }
+    .bg-night { display: none; }
+    .stars { display: none; }
+    .clouds { display: inline; }
+    .hill-back { fill: #0369a1; opacity: 0.35; }
+    .hill-front { fill: #0c4a6e; opacity: 0.45; }
+    .title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      font-weight: 800;
+      font-size: 46px;
+      fill: #ffffff;
+      letter-spacing: 1px;
+    }
+    .subtitle {
+      font-family: Menlo, Consolas, 'Courier New', monospace;
+      font-weight: 600;
+      font-size: 14px;
+      fill: #e0f2fe;
+      letter-spacing: 3px;
+    }
+    .badge-bg { fill: rgba(15, 23, 42, 0.28); stroke: rgba(255, 255, 255, 0.32); }
+    .badge-txt {
+      font-family: Menlo, Consolas, monospace;
+      font-size: 11px;
+      fill: #f8fafc;
+      letter-spacing: 1.5px;
+    }
+    @media (prefers-color-scheme: dark) {
+      .bg-day { display: none; }
+      .bg-night { display: inline; }
+      .stars { display: inline; }
+      .clouds { display: none; }
+      .hill-back { fill: #1e293b; opacity: 0.65; }
+      .hill-front { fill: #0f172a; opacity: 0.85; }
+      .subtitle { fill: #7dd3fc; }
+      .badge-bg { fill: rgba(15, 23, 42, 0.55); stroke: rgba(125, 211, 252, 0.35); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .anim { display: none; }
+    }
+  </style>
+
+  <g clip-path="url(#banner-clip)">
+    <rect class="bg-day" width="1200" height="185" fill="url(#sky-day)"/>
+    <rect class="bg-night" width="1200" height="185" fill="url(#sky-night)"/>
+
+    <!-- Daytime pixel clouds -->
+    <g class="clouds" fill="#ffffff" opacity="0.28">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-120 0;1260 0" dur="38s" repeatCount="indefinite"/>
+        <rect x="60" y="30" width="54" height="12" rx="2"/>
+        <rect x="74" y="20" width="28" height="12" rx="2"/>
+        <rect x="420" y="44" width="66" height="12" rx="2"/>
+        <rect x="436" y="34" width="34" height="12" rx="2"/>
+        <rect x="860" y="26" width="58" height="12" rx="2"/>
+        <rect x="876" y="16" width="26" height="12" rx="2"/>
+      </g>
+    </g>
+
+    <!-- Nighttime twinkling pixel stars -->
+    <g class="stars" fill="#e0f2fe">
+      <rect x="82" y="26" width="3" height="3"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.8s" repeatCount="indefinite"/></rect>
+      <rect x="195" y="48" width="2" height="2"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.4s" repeatCount="indefinite"/></rect>
+      <rect x="310" y="22" width="3" height="3"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/></rect>
+      <rect x="455" y="34" width="2" height="2"><animate attributeName="opacity" values="0.8;0.1;0.8" dur="4.1s" repeatCount="indefinite"/></rect>
+      <rect x="740" y="24" width="3" height="3"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.1s" repeatCount="indefinite"/></rect>
+      <rect x="880" y="42" width="2" height="2"><animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite"/></rect>
+      <rect x="1020" y="28" width="3" height="3"><animate attributeName="opacity" values="0.3;0.95;0.3" dur="3.7s" repeatCount="indefinite"/></rect>
+      <rect x="1125" y="54" width="2" height="2"><animate attributeName="opacity" values="0.9;0.25;0.9" dur="2.9s" repeatCount="indefinite"/></rect>
+      <!-- Pixel crescent moon -->
+      <circle cx="1095" cy="44" r="14" fill="#fef08a" opacity="0.9"/>
+      <circle cx="1102" cy="40" r="12" fill="#172554"/>
+    </g>
+
+    <!-- Stepped pixel-art horizon silhouettes -->
+    <path class="hill-back" d="M0 185 V142 H90 V132 H170 V124 H250 V134 H360 V142 H510 V130 H620 V120 H710 V132 H840 V140 H960 V126 H1080 V136 H1200 V185 Z"/>
+    <path class="hill-front" d="M0 185 V158 H120 V150 H210 V158 H340 V162 H480 V152 H590 V146 H670 V156 H810 V162 H950 V150 H1060 V158 H1200 V185 Z"/>
+
+    <!-- Glowing horizon scanline -->
+    <rect x="0" y="157" width="1200" height="2" fill="url(#horizon-glow)"/>
+
+    <!-- Pixel town badge pill -->
+    <rect class="badge-bg" x="498" y="22" width="204" height="24" rx="12" stroke-width="1"/>
+    <circle cx="515" cy="34" r="3.5" fill="#4ade80">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text class="badge-txt" x="606" y="38" text-anchor="middle">HOR1ZON TOWN · ONLINE</text>
+
+    <!-- Main Greeting -->
+    <text class="title" x="600" y="96" text-anchor="middle">Hi, I'm Horizon</text>
+    <text class="subtitle" x="600" y="130" text-anchor="middle">AI ENGINEERING · INDIE TOOLS · ELECTRONIC INFO · DEUTSCH A2→C1</text>
+  </g>
+</svg>
